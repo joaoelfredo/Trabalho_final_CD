@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['ps5-controller']
+
+roboflow:
+  workspace: joao-elfredo
+  project: ps5-controller-detection-ejkgv
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/joao-elfredo/ps5-controller-detection-ejkgv/dataset/1
