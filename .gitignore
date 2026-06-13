@@ -1,0 +1,38 @@
+# ===== Saidas do YOLO / Ultralytics =====
+# resultados de treino/val/predict (as figuras importantes ja estao em assets/)
+runs/
+# cache de labels recriado automaticamente (dataset/*/labels.cache)
+*.cache
+# log de execucao do treino
+train_log.txt
+
+# ===== Pesos pre-treinados baixados automaticamente =====
+yolov8*.pt
+yolov5*.pt
+yolo11*.pt
+yolo26*.pt
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ===== Sistema operacional / editor =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ============================================================
+# NOTA sobre o modelo treinado (best.pt):
+#   O best.pt fica em runs/ (ignorado). Para disponibilizar o
+#   modelo final no GitHub, copie-o para a raiz e force a inclusao:
+#       cp runs/detect/runs/detect/ps5_controller/weights/best.pt ./best.pt
+#       git add -f best.pt
+#   (ou anexe-o como asset em um Release do GitHub - melhor p/ arquivos grandes)
+# ============================================================
